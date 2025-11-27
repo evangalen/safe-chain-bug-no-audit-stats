@@ -1,0 +1,6 @@
+{
+  "name": "safe-chain-bug-no-audit-stats",
+  "devDependencies": {
+    "@types/node": "^20.17.0"
+  }
+}
